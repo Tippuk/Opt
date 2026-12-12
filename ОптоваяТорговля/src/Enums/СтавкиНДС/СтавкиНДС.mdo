@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a0a0af88-4d92-4fa0-878b-5869ada886d6">
+  <producedTypes>
+    <refType typeId="86755bd6-49bc-46ac-ae38-eca06c25f3e8" valueTypeId="d09e22f1-99ee-4170-899d-468551d60bce"/>
+    <listType typeId="a75c2310-64d8-453c-bc5c-997cd6ef9cf5" valueTypeId="d5663ac4-1d2c-4fe4-81d7-3c371a21e9d1"/>
+    <managerType typeId="d1d3c1b0-7d35-4fd8-b281-319fe52cd272" valueTypeId="993dce16-1cc9-4ad6-ba44-209ba313d9e4"/>
+  </producedTypes>
+  <name>СтавкиНДС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ставки НДС</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="b37702be-14d0-4242-9818-bddb430be637">
+    <name>БезНДС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Без НДС</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4559fc90-0078-4cf6-89cc-66dce8ec0c59">
+    <name>НДС5</name>
+    <synonym>
+      <key>ru</key>
+      <value>НДС5</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="eef519c1-b4b5-427d-adb8-6c4c86928bfd">
+    <name>НДС7</name>
+    <synonym>
+      <key>ru</key>
+      <value>НДС7</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="674e4011-a0b0-424a-a736-7b6ee586b5fe">
+    <name>НДС10</name>
+    <synonym>
+      <key>ru</key>
+      <value>НДС10</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e08a08bb-9de3-412c-9cc7-b7e5d6b8bcb7">
+    <name>НДС22</name>
+    <synonym>
+      <key>ru</key>
+      <value>НДС22</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
